@@ -5,7 +5,7 @@ Email ✉️ **gouranshsattavan@gmail.com** For Collaboration/Project or Anythin
 
 - 🔭 **I’m currently working on:** A full working app and learning
 - 🌱 **I’m currently learning:** App Development 
-- 💬 **Ask me about:** Collaboration, Tech Support or anything else.
+- 💬 **Ask me about:** Collaboration, Tech Support or anything interesting.
 - 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I am Giyuu, and I love cats, anime and gaming.
 
